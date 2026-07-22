@@ -1,0 +1,19 @@
+{
+  "name": "mimo-feishu-bot",
+  "version": "1.0.0",
+  "description": "飞书机器人：接入小米 MiMo 大模型，支持对话、模型/思考深度切换、ASR 语音转写",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
+    "form-data": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,25 @@
+render: web
+  name: mimo-feishu-bot
+  env: node
+  buildCommand: npm install
+  startCommand: npm start
+  healthCheckPath: /health
+  envVars:
+  - key: FEISHU_APP_ID
+    sync: false
+  - key: FEISHU_APP_SECRET
+    sync: false
+  - key: FEISHU_VERIFICATION_TOKEN
+    sync: false
+  - key: MIMO_API_KEY
+    sync: false
+  - key: MIMO_BASE_URL
+    value: https://api.xiaomimimo.com/v1
+  - key: MIMO_DEFAULT_MODEL
+    value: mimo-v2.5-pro
+  - key: MIMO_DEFAULT_EFFORT
+    value: none
+  - key: MIMO_ASR_MODEL
+    value: mimo-v2.5-asr
+  - key: MIMO_ASR_ENDPOINT
+    value: /audio/transcriptions
